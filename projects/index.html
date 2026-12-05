@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfcf9">
+  <title>Projects | Atajan Garayev</title>
+  <meta name="description" content="Projects by Atajan Garayev in 3D tracking, LiDAR mapping, motion planning, gesture-controlled flight and multisensor localization.">
+  <link rel="canonical" href="https://atajan2000.github.io/projects/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atajan Garayev">
+  <meta property="og:title" content="Projects | Atajan Garayev">
+  <meta property="og:description" content="Projects by Atajan Garayev in 3D tracking, LiDAR mapping, motion planning, gesture-controlled flight and multisensor localization.">
+  <meta property="og:url" content="https://atajan2000.github.io/projects/">
+  <meta property="og:image" content="https://atajan2000.github.io/assets/trackscope-3d.webp">
+  <meta property="og:image:alt" content="Rerun view of KITTI LiDAR points, 3D track boxes and the camera image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="site-name" href="../">Atajan Garayev</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list" role="list">
+        <li><a href="../">About</a></li>
+        <li><a href="../publications/">Publications</a></li>
+        <li><a href="../projects/" aria-current="page">Projects</a></li>
+        <li><a href="../assets/Atajan-Garayev-CV.pdf" aria-label="View academic CV (PDF)">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <h1 class="page-heading">Projects</h1>
+
+    <section class="section" aria-labelledby="ongoing-heading">
+      <h2 id="ongoing-heading">Ongoing work</h2>
+      <article class="ongoing">
+        <h3>NavKit</h3>
+        <p>A Python toolkit for preparing sensor data for localization. It checks data quality, replays sensor streams in timestamp order and estimates vehicle velocity from radar Doppler measurements.</p>
+        <p class="meta">Pre-alpha. Tested on synthetic data.</p>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="completed-heading">
+      <h2 id="completed-heading">Completed projects</h2>
+      <ul class="project-list" role="list">
+        <li>
+          <article class="project" id="trackscope-3d">
+            <a class="project-thumb" href="https://youtu.be/2AG5jwUX0NE" aria-label="Watch the TrackScope-3D demo">
+              <img src="../assets/trackscope-3d.webp" width="560" height="296" decoding="async" alt="Rerun view of KITTI LiDAR points, 3D track boxes and the camera image">
+            </a>
+            <div>
+              <h3>TrackScope-3D</h3>
+              <p>Tracks vehicles and pedestrians in KITTI using precomputed PointRCNN detections. I compared three ways to match detections to tracks using the same tracking pipeline.</p>
+              <p class="methods">Kalman filtering, Hungarian assignment, ego-motion compensation, Rerun</p>
+              <ul class="link-list" role="list" aria-label="TrackScope-3D links">
+                <li><a href="https://github.com/Atajan2000/TrackScope-3D" aria-label="TrackScope-3D source code">Code</a></li>
+                <li><a href="https://youtu.be/2AG5jwUX0NE" aria-label="TrackScope-3D demonstration">Demo</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="project" id="lidar-maplab">
+            <a class="project-thumb" href="https://youtu.be/iKo8yrqCl1c" aria-label="Watch the LiDAR-MapLab demo">
+              <img src="../assets/lidar-maplab.webp" width="560" height="315" loading="lazy" decoding="async" alt="Completed 3D LiDAR map and estimated vehicle trajectory for KITTI sequence 04">
+            </a>
+            <div>
+              <h3>LiDAR-MapLab</h3>
+              <p>Estimates vehicle motion and builds a 3D map from LiDAR scans. On KITTI sequence 04, I compared point-to-point and point-to-plane ICP, aligning each scan with either the previous scan or a local map.</p>
+              <p class="methods">ICP, voxel mapping, Python, Rerun</p>
+              <ul class="link-list" role="list" aria-label="LiDAR-MapLab links">
+                <li><a href="https://github.com/Atajan2000/LiDAR-MapLab" aria-label="LiDAR-MapLab source code">Code</a></li>
+                <li><a href="https://youtu.be/iKo8yrqCl1c" aria-label="LiDAR-MapLab demonstration">Demo</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="project" id="dynamicmap3d">
+            <a class="project-thumb" href="https://youtu.be/esyoNU5KZYc" aria-label="Watch the DynamicMap3D demo">
+              <img src="../assets/dynamicmap3d.webp" width="560" height="296" loading="lazy" decoding="async" alt="Raw and filtered LiDAR maps side by side in Rerun, with removed points in orange">
+            </a>
+            <div>
+              <h3>DynamicMap3D</h3>
+              <p>Removes traces of moving objects from LiDAR maps. The offline method uses supplied poses to compare nearby scans and flag points where other scans show empty space. I evaluated it on three held-out segments of SemanticKITTI.</p>
+              <p class="methods">Range images, temporal free-space checks, Python, Rerun</p>
+              <ul class="link-list" role="list" aria-label="DynamicMap3D links">
+                <li><a href="https://github.com/Atajan2000/DynamicMap3D" aria-label="DynamicMap3D source code">Code</a></li>
+                <li><a href="https://youtu.be/esyoNU5KZYc" aria-label="DynamicMap3D demonstration">Demo</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="project" id="autopath-3d">
+            <a class="project-thumb" href="https://youtu.be/GumaBVDsYNs" aria-label="Watch the AutoPath-3D demo">
+              <img src="../assets/autopath-3d.webp" width="560" height="309" loading="lazy" decoding="async" alt="Simulated warehouse with the original drone route and a new route around a forklift">
+            </a>
+            <div>
+              <h3>AutoPath-3D</h3>
+              <p>Plans drone paths and checks flight trajectories against a known 3D map. In Webots, a simulated Crazyflie brakes and finds a new route when a forklift blocks its path. It holds position if it cannot find a route.</p>
+              <p class="methods">3D A*, RRT*, quintic trajectories, ROS 2 Jazzy, Webots</p>
+              <ul class="link-list" role="list" aria-label="AutoPath-3D links">
+                <li><a href="https://github.com/Atajan2000/AutoPath-3D" aria-label="AutoPath-3D source code">Code</a></li>
+                <li><a href="https://youtu.be/GumaBVDsYNs" aria-label="AutoPath-3D demonstration">Demo</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="project" id="gesture-drone">
+            <a class="project-thumb" href="https://www.bilibili.com/video/BV1Lm421n7jQ/" aria-label="Watch the Vision-Based Gesture-Controlled Drone System demo">
+              <img src="../assets/gesture-drone.webp" width="560" height="288" loading="lazy" decoding="async" alt="Eight hand poses with estimated landmarks and command labels">
+            </a>
+            <div>
+              <h3>Vision-Based Gesture-Controlled Drone System</h3>
+              <p>For my undergraduate thesis, I built an interface that recognizes eight hand gestures from webcam video. I tested it on a Prometheus 450 quadrotor, using the gestures to move, stop and land.</p>
+              <p class="methods">MediaPipe, TensorFlow Lite, DroneKit, MAVLink</p>
+              <ul class="link-list" role="list" aria-label="Vision-Based Gesture-Controlled Drone System links">
+                <li><a href="https://github.com/Atajan2000/Vision-Based-Hand-Gesture-Controlled-Drone-System" aria-label="Vision-Based Gesture-Controlled Drone System source code">Code</a></li>
+                <li><a href="https://www.bilibili.com/video/BV1Lm421n7jQ/" aria-label="Vision-Based Gesture-Controlled Drone System demonstration">Demo</a></li>
+                <li><a href="https://github.com/Atajan2000/Vision-Based-Hand-Gesture-Controlled-Drone-System/blob/main/docs/Atajan-Garayev-Gesture-Controlled-Drone-Thesis.pdf">Thesis</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <p class="credit">Webots models and textures in the AutoPath-3D screenshot © Cyberbotics Ltd. <a href="https://github.com/Atajan2000/AutoPath-3D/blob/main/THIRD_PARTY_NOTICES.md">Asset credits</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Atajan Garayev</span>
+  </footer>
+</body>
+</html>
