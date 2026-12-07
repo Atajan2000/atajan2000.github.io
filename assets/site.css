@@ -78,6 +78,7 @@ p:last-child { margin-bottom: 0; }
 .page-heading p { margin-top: 0.65rem; color: var(--secondary); }
 
 .citation { max-width: 76ch; }
+.citation + .citation { margin-top: 1.3rem; }
 .citation h3 { margin-bottom: 0.45rem; }
 .citation p { margin-bottom: 0.3rem; }
 .citation p:last-child { margin-bottom: 0; }

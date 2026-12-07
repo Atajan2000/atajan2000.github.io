@@ -34,6 +34,24 @@
   <main class="wrap" id="main" tabindex="-1">
     <h1 class="page-heading">Projects</h1>
 
+    <section class="section" aria-labelledby="research-projects-heading">
+      <h2 id="research-projects-heading">Research projects</h2>
+      <article class="citation" id="gatingnet">
+        <h3>GatingNet</h3>
+        <p>I co-developed a model that filters candidate track–detection pairs before assignment in online multi-object tracking. It uses geometry, motion, uncertainty, and detection confidence to decide which pairs to keep.</p>
+        <p>Across MOT17-SDP, MOT20, DanceTrack, and KITTI, the default gate pruned 73.98% of candidate pairs and achieved a macro-average pair F1 of 97.33%. The repository includes training and evaluation scripts and a CPU smoke test using synthetic data.</p>
+        <ul class="link-list meta" role="list" aria-label="GatingNet links">
+          <li><a href="https://github.com/Atajan2000/GatingNet">GatingNet Code</a></li>
+          <li><a href="https://github.com/Atajan2000/GatingNet/blob/main/paper/GatingNet.pdf">Manuscript (PDF)</a></li>
+        </ul>
+      </article>
+      <article class="citation" id="svtrnet">
+        <h3>SVTRNet</h3>
+        <p>I co-developed a model that estimates satellite measurement reliability from sky-facing fisheye images and GNSS observations over time. It predicts measurement weights and pseudorange corrections for a weighted least-squares solver that estimates the vehicle’s position.</p>
+        <p class="meta">Manuscript under review at <i>IEEE Transactions on Vehicular Technology</i>.</p>
+      </article>
+    </section>
+
     <section class="section" aria-labelledby="ongoing-heading">
       <h2 id="ongoing-heading">Ongoing work</h2>
       <article class="ongoing">
